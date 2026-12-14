@@ -1,8 +1,8 @@
 Report queries on the seeded sample database (application data, no dataset label)
 command: npm run seed && npm run report:queries
-commit: 674ed74 (the code that ran; the results are committed in a later commit)
-date: 2026-10-21T15:42:12.953Z
-database: aimemory_report; MongoDB 7.0.45
+commit: 5496478
+date: 2026-10-27T03:52:06.206Z
+database: aimemory_demo; MongoDB 8.3.11
 documents: users 3, categories 4, conversations 5, messages 19, memories 61 (58 current), auditlog 61
 
 [S1] Selection: Priya's current memories, newest first
